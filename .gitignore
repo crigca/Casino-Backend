@@ -9,3 +9,6 @@ dist/
 .DS_Store
 *.log
 
+# Estado de runtime del juego
+Data/balance.txt
+
